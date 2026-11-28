@@ -59,4 +59,4 @@ This codebase was started as a fork of [dumbpipe](https://github.com/n0-computer
 
 ## AI usage disclosure
 
-[I use LLMs when working on my projects.](https://dpc.pw/posts/personal-ai-usage-disclosure/)
+[I use LLMs when working on my projects.](https://dpc.pw/posts/he-went-to-the-slop-side/)
